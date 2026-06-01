@@ -26,8 +26,8 @@ cp AppIcon/*.* Payload/KClientV60.app/ || error_exit "$LINENO: Error copying ico
 /usr/libexec/PlistBuddy -c "Set :CFBundleName CDPB_PDA" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle name in Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName CDPB_PDA" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle display name in Info.plist"
 /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier pt.com.Sisinfo.CDPB_PDA" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle identifier in Info.plist"
-/usr/libexec/PlistBuddy -c "Set :CFBundleVersion 1.0.2" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle version in Info.plist"
-/usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 1.0.2" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle short version string in Info.plist"
+/usr/libexec/PlistBuddy -c "Set :CFBundleVersion 1.0.3" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle version in Info.plist"
+/usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 1.0.3" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating bundle short version string in Info.plist"
 
 /usr/libexec/PlistBuddy -c "Set :NSCameraUsageDescription 'CAMERAUSAGE DESCRIPTION'" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating Camera usage description in Info.plist"
 /usr/libexec/PlistBuddy -c "Set :NSLocationWhenInUseUsageDescription 'LOCATIONUSAGE DESCRIPTION'" Payload/KClientV60.app/Info.plist || error_exit "$LINENO: Error updating Location usage description in Info.plist"
